@@ -1,5 +1,6 @@
 import * as React from "react";
 import { Button, Input, Grid } from "@chakra-ui/react";
+// import observer from mobx-react
 
 function TodoAdd() {
   return (

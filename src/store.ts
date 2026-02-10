@@ -1,21 +1,10 @@
+// import makeAutoObservable from mobx
 // Standard interface and functions
 export interface Todo {
   id: number;
   text: string;
   done: boolean;
 }
-
-export const updateTodo = (todos: Todo[], id: number, text: string): Todo[] =>
-  todos.map((todo) => ({
-    ...todo,
-    text: todo.id === id ? text : todo.text,
-  }));
-
-export const toggleTodo = (todos: Todo[], id: number): Todo[] =>
-  todos.map((todo) => ({
-    ...todo,
-    done: todo.id === id ? !todo.done : todo.done,
-  }));
 
 export const removeTodo = (todos: Todo[], id: number): Todo[] =>
   todos.filter((todo) => todo.id !== id);
